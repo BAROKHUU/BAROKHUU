@@ -28,6 +28,16 @@
   <img src="https://skillicons.dev/icons?i=pytorch,git,docker,linux&theme=dark" alt="PyTorch, Git, Docker, Linux" />
 </p>
 
+## 🖥️ Operating Systems
+
+<p>
+  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu" />
+  <img src="https://img.shields.io/badge/AlmaLinux-262577?style=for-the-badge&logo=almalinux&logoColor=white" alt="AlmaLinux" />
+  <img src="https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logoColor=white" alt="Windows" />
+</p>
+
+I mainly use Ubuntu and Windows for everyday work and development, while exploring AlmaLinux to learn about Linux server administration.
+
 ## 🚀 Featured projects
 
 ### 🗺️ [MapMate](https://github.com/MapMate-HCMUT)
