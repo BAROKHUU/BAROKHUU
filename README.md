@@ -19,7 +19,7 @@
 **Languages & Web**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,cpp,js,react,nextjs,tailwind,nodejs&theme=dark" alt="Python, C++, JavaScript, React, Next.js, Tailwind CSS, Node.js" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,js,react,nodejs,tailwind,nodejs&theme=dark" alt="Python, C++, JavaScript, React, Node.js, Tailwind CSS, Node.js" />
 </p>
 
 **ML & Development Tools**
