@@ -19,7 +19,7 @@
 **Languages & Web**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,cpp,js,react,nodejs,bunjs,tailwind&theme=dark" alt="Python, C++, JavaScript, React, Node.js, Bun.js, Tailwind CSS" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,js,react,nodejs,tailwind&theme=dark" alt="Python, C++, JavaScript, React, Node.js, Tailwind CSS" />
 </p>
 
 **ML & Development Tools**
@@ -32,7 +32,6 @@
 
 <p>
   <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu" />
-  <img src="https://img.shields.io/badge/AlmaLinux-262577?style=for-the-badge&logo=almalinux&logoColor=white" alt="AlmaLinux" />
   <img src="https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logoColor=white" alt="Windows" />
 </p>
 
